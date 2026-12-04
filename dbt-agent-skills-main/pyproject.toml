@@ -1,0 +1,40 @@
+[project]
+name = "dbt-skills"
+version = "0.1.0"
+description = "Agent Skills for working with dbt"
+readme = "README.md"
+requires-python = ">=3.11"
+# Frontmatter validation in scripts/validate_repo.py parses real YAML rather
+# than approximating it; see the discussion on PR #161.
+dependencies = [
+    "pyyaml>=6.0",
+]
+
+[build-system]
+requires = ["setuptools>=82.0.1"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+exclude = ["evals", "evals.*", "scripts", "scripts.*", "tests", "tests.*"]
+
+[tool.setuptools.package-data]
+# The precompiled issue bundles are scoped to this one skill deliberately: they
+# are the only non-doc resource an agent loads at runtime, and each bundle is
+# self-contained (every issue carries its own action, automation_type, and
+# detection/fixing context), so the kb/ YAML corpus they are generated from does
+# not need to ship. A blanket **/*.json would pull in unrelated files from every
+# other skill.
+skills = [
+    "**/*.md",
+    "**/*.sh",
+    "dbt-migration/skills/upgrading-dbt/references/*.json",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "skills-ref @ git+https://github.com/agentskills/agentskills.git#subdirectory=skills-ref",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

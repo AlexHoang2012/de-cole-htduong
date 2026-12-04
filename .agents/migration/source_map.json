@@ -1,0 +1,1141 @@
+{
+ "package": "dbt-labs/dbt-agent-skills",
+ "version": "1.6.4",
+ "source_root": "dbt-agent-skills-main",
+ "files": {
+  ".agents/skills/adding-dbt-unit-test/references/examples.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/adding-dbt-unit-test/references/examples.md",
+   "source_sha256": "eeb3a31ba2224d611d4c29a3f3ac7907808fa0e6969d5c2186092529920219e1",
+   "skill": "adding-dbt-unit-test",
+   "relocated": false
+  },
+  ".agents/skills/adding-dbt-unit-test/references/spec.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/adding-dbt-unit-test/references/spec.md",
+   "source_sha256": "8d3a4f9895d988a8eef262f44669b9e520b0299c44e9b58e4acc91bd2ab787f9",
+   "skill": "adding-dbt-unit-test",
+   "relocated": false
+  },
+  ".agents/skills/adding-dbt-unit-test/references/special-cases-ephemeral-dependency.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/adding-dbt-unit-test/references/special-cases-ephemeral-dependency.md",
+   "source_sha256": "9333220abbe0efe146631405a380fd1b2a98c972527df4151fa178d253e3a41e",
+   "skill": "adding-dbt-unit-test",
+   "relocated": false
+  },
+  ".agents/skills/adding-dbt-unit-test/references/special-cases-incremental-model.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/adding-dbt-unit-test/references/special-cases-incremental-model.md",
+   "source_sha256": "9264d0bef874c77b7fc19a7e1406409f24f693bbd6e3e479bbe19839c9747509",
+   "skill": "adding-dbt-unit-test",
+   "relocated": false
+  },
+  ".agents/skills/adding-dbt-unit-test/references/special-cases-special-case-overrides.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/adding-dbt-unit-test/references/special-cases-special-case-overrides.md",
+   "source_sha256": "8f90954286cbe1c5ab105137255000aeea641413ed1f23324abb874fcae82137",
+   "skill": "adding-dbt-unit-test",
+   "relocated": false
+  },
+  ".agents/skills/adding-dbt-unit-test/references/special-cases-versioned-model.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/adding-dbt-unit-test/references/special-cases-versioned-model.md",
+   "source_sha256": "1a88625d7a9166881e945125ea6f7b1b3963bb5e9f3e1efbf1d9d996d2e34005",
+   "skill": "adding-dbt-unit-test",
+   "relocated": false
+  },
+  ".agents/skills/adding-dbt-unit-test/references/warehouse-bigquery-caveats.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/adding-dbt-unit-test/references/warehouse-bigquery-caveats.md",
+   "source_sha256": "c259e4400cda127e3e6ac1044e70e68b4f99fa179dc7f22ae1bddef6112cd16c",
+   "skill": "adding-dbt-unit-test",
+   "relocated": false
+  },
+  ".agents/skills/adding-dbt-unit-test/references/warehouse-bigquery-data-types.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/adding-dbt-unit-test/references/warehouse-bigquery-data-types.md",
+   "source_sha256": "7c605113880c1cb7febf4313c3cd44ecf6fed7fec22a9f580430029a53564326",
+   "skill": "adding-dbt-unit-test",
+   "relocated": false
+  },
+  ".agents/skills/adding-dbt-unit-test/references/warehouse-postgres-data-types.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/adding-dbt-unit-test/references/warehouse-postgres-data-types.md",
+   "source_sha256": "be4f2f6c66b722baadc827fa81e4ca3f1ce3175cb002d2a8dfb33aeef5cdbba0",
+   "skill": "adding-dbt-unit-test",
+   "relocated": false
+  },
+  ".agents/skills/adding-dbt-unit-test/references/warehouse-redshift-caveats.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/adding-dbt-unit-test/references/warehouse-redshift-caveats.md",
+   "source_sha256": "5bec6b91712be0b93061982c9923acd6bda2eb02a67697fdc13cabffc3f948b1",
+   "skill": "adding-dbt-unit-test",
+   "relocated": false
+  },
+  ".agents/skills/adding-dbt-unit-test/references/warehouse-redshift-data-types.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/adding-dbt-unit-test/references/warehouse-redshift-data-types.md",
+   "source_sha256": "82669225e3de247388d56341ea66deaf436395ef2fff34911c79dceb93aa6138",
+   "skill": "adding-dbt-unit-test",
+   "relocated": false
+  },
+  ".agents/skills/adding-dbt-unit-test/references/warehouse-snowflake-data-types.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/adding-dbt-unit-test/references/warehouse-snowflake-data-types.md",
+   "source_sha256": "d7eb96ce9710da807eab9e2e6c2667970c80c97681726e58176ac7b036d82ad2",
+   "skill": "adding-dbt-unit-test",
+   "relocated": false
+  },
+  ".agents/skills/adding-dbt-unit-test/references/warehouse-spark-data-types.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/adding-dbt-unit-test/references/warehouse-spark-data-types.md",
+   "source_sha256": "293587b72bb78c366d798e261373c22025b5db6b319932ac8e0dbb9a62b749c7",
+   "skill": "adding-dbt-unit-test",
+   "relocated": false
+  },
+  ".agents/skills/adding-dbt-unit-test/SKILL.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/adding-dbt-unit-test/SKILL.md",
+   "source_sha256": "b185a1ead7471bd128ef8892ffc39a4d31dcfd1053fcb81dc6955f4e7ca2778e",
+   "skill": "adding-dbt-unit-test",
+   "relocated": false
+  },
+  ".agents/skills/answering-natural-language-questions-with-dbt/SKILL.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/answering-natural-language-questions-with-dbt/SKILL.md",
+   "source_sha256": "78f639fac280783545aa3fd86005cd0d99b4af8456307f5daaa772c4ebd50489",
+   "skill": "answering-natural-language-questions-with-dbt",
+   "relocated": false
+  },
+  ".agents/skills/building-dbt-semantic-layer/references/best-practices.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/building-dbt-semantic-layer/references/best-practices.md",
+   "source_sha256": "3245769a187a8297808b036bec3582ff65340a4c2bbf65551d34d49e0981019e",
+   "skill": "building-dbt-semantic-layer",
+   "relocated": false
+  },
+  ".agents/skills/building-dbt-semantic-layer/references/latest-spec.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/building-dbt-semantic-layer/references/latest-spec.md",
+   "source_sha256": "6135aa4aa198a1c13e077c22944deed22474b1173317a235190c99b4effabfb2",
+   "skill": "building-dbt-semantic-layer",
+   "relocated": false
+  },
+  ".agents/skills/building-dbt-semantic-layer/references/legacy-spec.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/building-dbt-semantic-layer/references/legacy-spec.md",
+   "source_sha256": "08aaa28eac070fbedf2d9f1ea682366e943a0fd228602dcfc87f95c6d25957c1",
+   "skill": "building-dbt-semantic-layer",
+   "relocated": false
+  },
+  ".agents/skills/building-dbt-semantic-layer/references/time-spine.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/building-dbt-semantic-layer/references/time-spine.md",
+   "source_sha256": "7a1d4728f82f17bf6084875ccc460f7095ed275e590889e1c00beccd1447dd43",
+   "skill": "building-dbt-semantic-layer",
+   "relocated": false
+  },
+  ".agents/skills/building-dbt-semantic-layer/SKILL.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/building-dbt-semantic-layer/SKILL.md",
+   "source_sha256": "d45338208eb4e9e0d3876c6fc601900fcc5584280cdb0c5ed0d1173de33091d0",
+   "skill": "building-dbt-semantic-layer",
+   "relocated": false
+  },
+  ".agents/skills/configuring-dbt-mcp-server/references/environment-variables.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/configuring-dbt-mcp-server/references/environment-variables.md",
+   "source_sha256": "91841145020d2b8a40ea3703cd4ab17e657d6841246295fd503d31e977f4de6d",
+   "skill": "configuring-dbt-mcp-server",
+   "relocated": false
+  },
+  ".agents/skills/configuring-dbt-mcp-server/references/finding-credentials.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/configuring-dbt-mcp-server/references/finding-credentials.md",
+   "source_sha256": "07ebffe9c567d02874e819f479c99856b12399434ee9486118d96ce2d318296a",
+   "skill": "configuring-dbt-mcp-server",
+   "relocated": false
+  },
+  ".agents/skills/configuring-dbt-mcp-server/references/troubleshooting.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/configuring-dbt-mcp-server/references/troubleshooting.md",
+   "source_sha256": "3bdaf93331c3309307d9143afe53f366d9ea27d6dcbb6f76550c6058bd2c7f80",
+   "skill": "configuring-dbt-mcp-server",
+   "relocated": false
+  },
+  ".agents/skills/configuring-dbt-mcp-server/SKILL.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/configuring-dbt-mcp-server/SKILL.md",
+   "source_sha256": "67e5edc814e308f95d54fafd338a49d0639390131be25ad9112dc0c3e2cd7758",
+   "skill": "configuring-dbt-mcp-server",
+   "relocated": false
+  },
+  ".agents/skills/fetching-dbt-docs/scripts/search-dbt-docs.sh": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/fetching-dbt-docs/scripts/search-dbt-docs.sh",
+   "source_sha256": "7a08c4f0ae1dad1cb0601a179636a1038bc221aea3c3a9ed5389a3518379b7b3",
+   "skill": "fetching-dbt-docs",
+   "relocated": false
+  },
+  ".agents/skills/fetching-dbt-docs/SKILL.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/fetching-dbt-docs/SKILL.md",
+   "source_sha256": "8f927bf284e73ab676418a5bcdeb16b9009a013378949c71dbda1814263cabb1",
+   "skill": "fetching-dbt-docs",
+   "relocated": false
+  },
+  ".agents/skills/maintaining-dbt-documentation/scripts/audit_coverage.py": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/maintaining-dbt-documentation/audit_coverage.py",
+   "source_sha256": "ffe9f765e6b0cf25b5fd1a838a983f325def1ed5e103c23f1ae051491c5b5536",
+   "skill": "maintaining-dbt-documentation",
+   "relocated": true
+  },
+  ".agents/skills/maintaining-dbt-documentation/SKILL.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/maintaining-dbt-documentation/SKILL.md",
+   "source_sha256": "61359d2f9feccde23746cb6fe057b534a589a64e37e503e8e940cac4d28b197a",
+   "skill": "maintaining-dbt-documentation",
+   "relocated": false
+  },
+  ".agents/skills/querying-the-dbt-information-schema/references/view-columns.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/querying-the-dbt-information-schema/references/view-columns.md",
+   "source_sha256": "357176b0288c8ba692255ff4eefcfdbcf3d1f3b2e93c73606d46e7dc31a70d60",
+   "skill": "querying-the-dbt-information-schema",
+   "relocated": false
+  },
+  ".agents/skills/querying-the-dbt-information-schema/SKILL.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/querying-the-dbt-information-schema/SKILL.md",
+   "source_sha256": "e8c7017c8b0092281249d24c8400a73c7d0752a819bc11058793583dff3b8611",
+   "skill": "querying-the-dbt-information-schema",
+   "relocated": false
+  },
+  ".agents/skills/running-dbt-commands/SKILL.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/running-dbt-commands/SKILL.md",
+   "source_sha256": "15370dc558397eba8aee4a26b83cc5e6871c5b64c56c8f55aa90cf9a33306bff",
+   "skill": "running-dbt-commands",
+   "relocated": false
+  },
+  ".agents/skills/troubleshooting-dbt-job-errors/references/investigation-template.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/troubleshooting-dbt-job-errors/references/investigation-template.md",
+   "source_sha256": "351ea62958b63303bd53ea636aa5410b04232d5ddf61f14e5cf1f0da1cceab3d",
+   "skill": "troubleshooting-dbt-job-errors",
+   "relocated": false
+  },
+  ".agents/skills/troubleshooting-dbt-job-errors/SKILL.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/troubleshooting-dbt-job-errors/SKILL.md",
+   "source_sha256": "899cb284651b722de729c0a4fe4761f4a536f0a6c48f4aad8fe44ab7783d1b7a",
+   "skill": "troubleshooting-dbt-job-errors",
+   "relocated": false
+  },
+  ".agents/skills/using-dbt-for-analytics-engineering/references/debugging-dbt-errors.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/using-dbt-for-analytics-engineering/references/debugging-dbt-errors.md",
+   "source_sha256": "933c04f5dbffdac1820c89fc8b2f339e7906a07995d47c796c25f89095d1b0de",
+   "skill": "using-dbt-for-analytics-engineering",
+   "relocated": false
+  },
+  ".agents/skills/using-dbt-for-analytics-engineering/references/discovering-data.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/using-dbt-for-analytics-engineering/references/discovering-data.md",
+   "source_sha256": "c9eedadd6defa42cd31912c01d118349cd8eb258e44af9397cbeaf4db61bbef2",
+   "skill": "using-dbt-for-analytics-engineering",
+   "relocated": false
+  },
+  ".agents/skills/using-dbt-for-analytics-engineering/references/evaluating-impact-of-a-dbt-model-change.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/using-dbt-for-analytics-engineering/references/evaluating-impact-of-a-dbt-model-change.md",
+   "source_sha256": "7f4c4542d72834cc3d0f6aa9a488c4bdbd48d189744020632dc66ea76f3b3f72",
+   "skill": "using-dbt-for-analytics-engineering",
+   "relocated": false
+  },
+  ".agents/skills/using-dbt-for-analytics-engineering/references/managing-packages.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/using-dbt-for-analytics-engineering/references/managing-packages.md",
+   "source_sha256": "e91601808e75fd5dba61fb471d3e3e67a2f88f46a55252446924b6d2e7e196d1",
+   "skill": "using-dbt-for-analytics-engineering",
+   "relocated": false
+  },
+  ".agents/skills/using-dbt-for-analytics-engineering/references/planning-dbt-models.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/using-dbt-for-analytics-engineering/references/planning-dbt-models.md",
+   "source_sha256": "da9c9431b59c3da8a67466896139841046be5287115434f26da60882e1b7a6fc",
+   "skill": "using-dbt-for-analytics-engineering",
+   "relocated": false
+  },
+  ".agents/skills/using-dbt-for-analytics-engineering/references/writing-data-tests.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/using-dbt-for-analytics-engineering/references/writing-data-tests.md",
+   "source_sha256": "2b110c633f3696c2f3d620535f927fc93a5a90e64bdc32759c62617cab53b0f2",
+   "skill": "using-dbt-for-analytics-engineering",
+   "relocated": false
+  },
+  ".agents/skills/using-dbt-for-analytics-engineering/references/writing-documentation.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/using-dbt-for-analytics-engineering/references/writing-documentation.md",
+   "source_sha256": "99796521bfb88076703b73983e5c4a484e6470322fd908911a2407c2736c0552",
+   "skill": "using-dbt-for-analytics-engineering",
+   "relocated": false
+  },
+  ".agents/skills/using-dbt-for-analytics-engineering/scripts/review_run_results.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/using-dbt-for-analytics-engineering/scripts/review_run_results.md",
+   "source_sha256": "c8554bbb0d1683706cdea7a98496cc2af5f4774b7c236bd90f5d72612dcfaa93",
+   "skill": "using-dbt-for-analytics-engineering",
+   "relocated": false
+  },
+  ".agents/skills/using-dbt-for-analytics-engineering/SKILL.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/using-dbt-for-analytics-engineering/SKILL.md",
+   "source_sha256": "bcbf2ea18ff5a6ba5988febf0d8989560cbe05fdf76e61c84ef3f012c5f79a7b",
+   "skill": "using-dbt-for-analytics-engineering",
+   "relocated": false
+  },
+  ".agents/skills/using-dbt-state/SKILL.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/using-dbt-state/SKILL.md",
+   "source_sha256": "5fea67a5be7745872dbecb7dbb10d3f1fac6093ac944714ecce5d483cdd802ec",
+   "skill": "using-dbt-state",
+   "relocated": false
+  },
+  ".agents/skills/working-with-dbt-mesh/references/cross-project-collaboration.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/working-with-dbt-mesh/references/cross-project-collaboration.md",
+   "source_sha256": "7929c38a90e5472912fd69784a89ff42b96935b35cea64b7679edfde1eec5278",
+   "skill": "working-with-dbt-mesh",
+   "relocated": false
+  },
+  ".agents/skills/working-with-dbt-mesh/references/groups-and-access.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/working-with-dbt-mesh/references/groups-and-access.md",
+   "source_sha256": "101b5a401654f4461d1e2b58a7c1b529f00d85d582b7c0d68a8f0a5e27d7e324",
+   "skill": "working-with-dbt-mesh",
+   "relocated": false
+  },
+  ".agents/skills/working-with-dbt-mesh/references/model-contracts.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/working-with-dbt-mesh/references/model-contracts.md",
+   "source_sha256": "81dfabcce915f62fa684da88a0d3389d86cc67acdda60eb81923f75694415d24",
+   "skill": "working-with-dbt-mesh",
+   "relocated": false
+  },
+  ".agents/skills/working-with-dbt-mesh/references/model-versions.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/working-with-dbt-mesh/references/model-versions.md",
+   "source_sha256": "c828f842ec4df3cd7303a35e8acd4cc376ba3453e27ed51c5a1a86991c452455",
+   "skill": "working-with-dbt-mesh",
+   "relocated": false
+  },
+  ".agents/skills/working-with-dbt-mesh/SKILL.md": {
+   "source": "dbt-agent-skills-main/skills/dbt/skills/working-with-dbt-mesh/SKILL.md",
+   "source_sha256": "69a2701a0dfd63cd03c3e2de6dad33df45d53841cafaa1789062dcb799ad271d",
+   "skill": "working-with-dbt-mesh",
+   "relocated": false
+  },
+  ".agents/skills/creating-mermaid-dbt-dag/references/parsing-code-directly.md": {
+   "source": "dbt-agent-skills-main/skills/dbt-extras/skills/creating-mermaid-dbt-dag/references/parsing-code-directly.md",
+   "source_sha256": "2482739894a5d77ff06bb0fb73e8e364bee049186b48c69ab3eb54c8e2648d82",
+   "skill": "creating-mermaid-dbt-dag",
+   "relocated": false
+  },
+  ".agents/skills/creating-mermaid-dbt-dag/references/using-get-lineage-dev.md": {
+   "source": "dbt-agent-skills-main/skills/dbt-extras/skills/creating-mermaid-dbt-dag/references/using-get-lineage-dev.md",
+   "source_sha256": "cd74338d12b2da4a00cbe20b30477c5006b1a84e10cb89b3cb0d7f649f7a00bf",
+   "skill": "creating-mermaid-dbt-dag",
+   "relocated": false
+  },
+  ".agents/skills/creating-mermaid-dbt-dag/references/using-get-lineage.md": {
+   "source": "dbt-agent-skills-main/skills/dbt-extras/skills/creating-mermaid-dbt-dag/references/using-get-lineage.md",
+   "source_sha256": "ab5763438d5855cdacc2718e9957694a690aea10addeb9334a1a59dec4050a79",
+   "skill": "creating-mermaid-dbt-dag",
+   "relocated": false
+  },
+  ".agents/skills/creating-mermaid-dbt-dag/references/using-manifest-json.md": {
+   "source": "dbt-agent-skills-main/skills/dbt-extras/skills/creating-mermaid-dbt-dag/references/using-manifest-json.md",
+   "source_sha256": "30f8981f2c8f4dd21670b6f4275d9a74f68875d44eb0d636e3cfd4da5277ba7d",
+   "skill": "creating-mermaid-dbt-dag",
+   "relocated": false
+  },
+  ".agents/skills/creating-mermaid-dbt-dag/SKILL.md": {
+   "source": "dbt-agent-skills-main/skills/dbt-extras/skills/creating-mermaid-dbt-dag/SKILL.md",
+   "source_sha256": "e87fa271fbcc1425643a509482e8ca9f9d77f586848ccf7a147257d0c57c5e05",
+   "skill": "creating-mermaid-dbt-dag",
+   "relocated": false
+  },
+  ".agents/skills/migrating-dbt-core-to-v2/references/classification-categories.md": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/migrating-dbt-core-to-v2/references/classification-categories.md",
+   "source_sha256": "893aa27e4589c8e3038c1965fd5cd5b474ff05da20d5805455e93440ae046ec6",
+   "skill": "migrating-dbt-core-to-v2",
+   "relocated": false
+  },
+  ".agents/skills/migrating-dbt-core-to-v2/references/error-patterns-reference.md": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/migrating-dbt-core-to-v2/references/error-patterns-reference.md",
+   "source_sha256": "e573557f7dba8f2d55beea4c7ff9d2e267ee64e5287754f89313937002eb1554",
+   "skill": "migrating-dbt-core-to-v2",
+   "relocated": false
+  },
+  ".agents/skills/migrating-dbt-core-to-v2/references/README.md": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/migrating-dbt-core-to-v2/references/README.md",
+   "source_sha256": "fd0910070e45ad538775014e219516a248546e025602dcd39aee6a85e73d6e84",
+   "skill": "migrating-dbt-core-to-v2",
+   "relocated": false
+  },
+  ".agents/skills/migrating-dbt-core-to-v2/SKILL.md": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/migrating-dbt-core-to-v2/SKILL.md",
+   "source_sha256": "4fe4023f9cb0c5d9db738b8618d2afff3bb61f535a7181461467e63ba0b712fa",
+   "skill": "migrating-dbt-core-to-v2",
+   "relocated": false
+  },
+  ".agents/skills/migrating-dbt-project-across-platforms/references/generating-unit-tests.md": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/migrating-dbt-project-across-platforms/references/generating-unit-tests.md",
+   "source_sha256": "24b4fc331c7e8e9e3673e51df60707e072012a48b93041eea1ca2be699c27716",
+   "skill": "migrating-dbt-project-across-platforms",
+   "relocated": false
+  },
+  ".agents/skills/migrating-dbt-project-across-platforms/references/installing-dbt-fusion.md": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/migrating-dbt-project-across-platforms/references/installing-dbt-fusion.md",
+   "source_sha256": "a394a89d5c3c58ee884272be655388986be69544d22d16faae417a48e217fdba",
+   "skill": "migrating-dbt-project-across-platforms",
+   "relocated": false
+  },
+  ".agents/skills/migrating-dbt-project-across-platforms/references/switching-targets.md": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/migrating-dbt-project-across-platforms/references/switching-targets.md",
+   "source_sha256": "a45837f223ee87d2f043ea13e448ecddbee7568425064d1099f0175c59ede45f",
+   "skill": "migrating-dbt-project-across-platforms",
+   "relocated": false
+  },
+  ".agents/skills/migrating-dbt-project-across-platforms/SKILL.md": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/migrating-dbt-project-across-platforms/SKILL.md",
+   "source_sha256": "ef76c8f008e8a4136c350d6ce0b3f840b660c5d2d07238c40b0d7bdeb5a27db1",
+   "skill": "migrating-dbt-project-across-platforms",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/_schema.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/_schema.json",
+   "source_sha256": "6c05efa055bcfbba2c6b6886307f57ac09c7c416fff6b9f38252e8b6b518f536",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/bigquery/1_3_008.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/bigquery/1_3_008.yaml",
+   "source_sha256": "a04fdf4a12684467426faeb5993e87b5eb60f083b0c49262a28477b68b0aaecb",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/bigquery/1_3_009.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/bigquery/1_3_009.yaml",
+   "source_sha256": "445d01c2b8f073159769bdb39cf3976905acb827bef726b0c2d3e56abf7ca40d",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/bigquery/1_3_012.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/bigquery/1_3_012.yaml",
+   "source_sha256": "01bcfc05a787b4b695d6f0cdd45b441b4dbecc4bd492f69dcf639785ce406694",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/bigquery/1_4_015.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/bigquery/1_4_015.yaml",
+   "source_sha256": "a0f962aa82afa6fddc53a72be99ac4fa9950e01785aad6940c0b2baca570033b",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/bigquery/1_6_006.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/bigquery/1_6_006.yaml",
+   "source_sha256": "4f1aa71eff3ad023fc7baf11851deb2487b9316ce340f82bb249c602961328f0",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/core/1_10_001.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/core/1_10_001.yaml",
+   "source_sha256": "039048d3e502737512ef93f58fd36c699d932b6240cdeed52edb8e83601bf873",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/core/1_10_002.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/core/1_10_002.yaml",
+   "source_sha256": "eccd03e7afe59182f09c4f90027d62f5f492e05a4b4c115fde0f7f01506b35db",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/core/1_11_001.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/core/1_11_001.yaml",
+   "source_sha256": "b7f9511fe14ed8764a0f03efba51e7e6832685cd7f03c3fba9b89f846dc4a4bb",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/core/1_11_002.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/core/1_11_002.yaml",
+   "source_sha256": "c1f6f6eceb235033309458741082d373b8f1a264110912495698696fb7b23582",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/core/1_11_003.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/core/1_11_003.yaml",
+   "source_sha256": "e75cd67016c9abbaa24e245663571ddf499c7c10ff4ada50e88d8047bcf50fb4",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/core/1_11_004.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/core/1_11_004.yaml",
+   "source_sha256": "b0ae2d8481cbfded445b393a102c7575d12c63885a8d5d591a01088691ee7bcd",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/core/1_11_005.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/core/1_11_005.yaml",
+   "source_sha256": "f88eac7cafd6519fd04c36e0b9d029af7f1eda2c1c956475f9746e025e838199",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/core/1_11_006.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/core/1_11_006.yaml",
+   "source_sha256": "9b1ab4739993f532414cb1a5dab58c7570946d028e1454a2fcaf36d40a061dfe",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/core/1_11_007.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/core/1_11_007.yaml",
+   "source_sha256": "8e48b1a0e8188a1d7fbcaa8fe5f963636448bf6a74319ff5af578bbdc947c9e7",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/core/1_3_001.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/core/1_3_001.yaml",
+   "source_sha256": "ed2092df1af187ac58f3895f0a7457e5d5440eb3222ce4f25fdd9c70d3a77682",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/core/1_3_002.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/core/1_3_002.yaml",
+   "source_sha256": "f2c4f97cc8f815992bf22ff8a97a7a92b65a2b1330ccbd5bd675f4245657d262",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/core/1_3_003.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/core/1_3_003.yaml",
+   "source_sha256": "f1c29b369f2c72e0e6e314114078161228a1c0d51bfbb6e84eccfd7ed5cd250c",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/core/1_3_013.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/core/1_3_013.yaml",
+   "source_sha256": "cf29994319bf02b9b0dfddd2da531ec4c57e421bcf1d6beee3ec20969599b6e9",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/core/1_3_014.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/core/1_3_014.yaml",
+   "source_sha256": "f152739b9990694be0bf81821bcf6d3ff26a1de996263bfb5eef0851442e143d",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/core/1_4_001.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/core/1_4_001.yaml",
+   "source_sha256": "7eadbf9088af50df30f3edfd412f09bb31d8d97022fd8ae1139a3eb9c9599e81",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/core/1_4_002.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/core/1_4_002.yaml",
+   "source_sha256": "4ec53394eb7ad33f327ce713bd16478c164f27bc581c52ff2f3cbb200f5a4f97",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/core/1_4_003.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/core/1_4_003.yaml",
+   "source_sha256": "d81edc1de545351eb1506de66592e4fa2028f42b712801600958d2522b71ecec",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/core/1_4_004.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/core/1_4_004.yaml",
+   "source_sha256": "0712064761b4914f5624ff8147ff14eeb4edb6be3e1265bebaf6989a84eecc0d",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/core/1_4_005.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/core/1_4_005.yaml",
+   "source_sha256": "d15c85a20950cd21bfccf9ec2cdc1b6f3b5a872ef4f44a718a3fa1d3fefa71d8",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/core/1_4_006.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/core/1_4_006.yaml",
+   "source_sha256": "b69a5846075a01b75818236f1ced3c15f8d182ebb2cd648e5f2dd794c806c6b1",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/core/1_4_007.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/core/1_4_007.yaml",
+   "source_sha256": "bd12866f379641f4d08850129262d9c9cb26b63aa0a8c5710cf1afffdac48c65",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/core/1_4_008.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/core/1_4_008.yaml",
+   "source_sha256": "6f3e95087198833f53a22166d5b38fd7f21c5c60324115e637a8a0cc1fdf2839",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/core/1_5_001.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/core/1_5_001.yaml",
+   "source_sha256": "ff3a7b5cb965a443266a84050b5aa6ccf03f2aa1aaa67a56a3a5a7863aade22d",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/core/1_5_002.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/core/1_5_002.yaml",
+   "source_sha256": "f932c3e6da1478ecc871492c37e610b8d2b36ed0cdd895e25203a1e58b5d3419",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/core/1_5_003.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/core/1_5_003.yaml",
+   "source_sha256": "9b26ab3aea2f38961fae598daaa2fb9cf44379ca2e9bf07541647a6d17220f94",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/core/1_6_001.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/core/1_6_001.yaml",
+   "source_sha256": "966da4b97c22b9b7c87964e029f124fb1176a3d871eb3f0326c7900162406db0",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/core/1_6_002.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/core/1_6_002.yaml",
+   "source_sha256": "69e3483924d1a0b70b00d0ff20326cf026278a97ccaf242f50a2d404478a6026",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/core/1_6_003.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/core/1_6_003.yaml",
+   "source_sha256": "35c2c283b79d23b3a9f000ca9a16d70e1e97cbd33013dcea30fa590289888793",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/core/1_6_011.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/core/1_6_011.yaml",
+   "source_sha256": "9383c00cd657dbab11befe002d514a7ab0db44370b4497af0130c6859a6ba70a",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/core/1_7_001.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/core/1_7_001.yaml",
+   "source_sha256": "a7fdd1fac922ae4ef0fe3f3e5633c8ebd55d3a50f14a55d42e23ea2816c6f41b",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/core/1_7_002.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/core/1_7_002.yaml",
+   "source_sha256": "3249a3a695bd4cdb36794c47596a1cd74b8653923466f912a76ab95021054468",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/core/1_7_003.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/core/1_7_003.yaml",
+   "source_sha256": "4b6678ce6ecbd97a53a7ad4de02743423c80332f0be6696ce6af0dfb93087005",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/core/1_7_008.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/core/1_7_008.yaml",
+   "source_sha256": "f8b1b1fa9b089dca1b10d71d1c9e30382276aabdef3c9930031287b67161ce68",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/core/1_7_009.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/core/1_7_009.yaml",
+   "source_sha256": "4c6612c9f5123bca7781b8702d023bfb3e0a3e84ad95b42bd46662953812ac56",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/core/1_7_010.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/core/1_7_010.yaml",
+   "source_sha256": "5fd769a9eadf493becf509c76accbdccf24aaf5a3a2a4a2fa8b5cd4d45e699e4",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/core/1_8_001.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/core/1_8_001.yaml",
+   "source_sha256": "e7db11d6865edf8c4d7a9ed8b39aa38e91f2fc7fd81bc76ba96bab9e1650f132",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/core/1_8_002.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/core/1_8_002.yaml",
+   "source_sha256": "277e87b4f0cc6553926ae8d5c5598bdce5f9706eea7b5d5c266be912b54f817b",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/core/1_8_003.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/core/1_8_003.yaml",
+   "source_sha256": "43e9b674ce60f2b102ffec0d57f9f8147bc6ac51b1c886f4ed1939d7e209de2b",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/core/1_8_004.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/core/1_8_004.yaml",
+   "source_sha256": "d5c56e8412299c653bf0a8c749c333bcd1108978ccc172af3052ec28d9a44e99",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/core/1_9_001.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/core/1_9_001.yaml",
+   "source_sha256": "3a5b9c9e536a2e5749c0b7d9cf7abe343251004d7398ceab6c0490de3bb4a769",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/core/1_9_002.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/core/1_9_002.yaml",
+   "source_sha256": "d10f71fd646effd78b09b5e2d41272e46361e586fdd0b08050c4e520ef323273",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/core/1_9_003.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/core/1_9_003.yaml",
+   "source_sha256": "121cb28af19f03422aacc35d8d2de3d52c836d8492f5463dac9b3c51d551e7b5",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/databricks/1_3_004.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/databricks/1_3_004.yaml",
+   "source_sha256": "647148bc86cba066b1242ce3a35b2e796ceac57504fc91be6a53214f244d651f",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/databricks/1_3_005.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/databricks/1_3_005.yaml",
+   "source_sha256": "dd047a47260e30587c83af65c0ff4f744a6fd190cb8b5d96c70a20f0b530956b",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/databricks/1_3_006.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/databricks/1_3_006.yaml",
+   "source_sha256": "98a9cdd977d60d685727ba88557d760648cffee16c35776193281b6fb5499c4c",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/databricks/1_5_010.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/databricks/1_5_010.yaml",
+   "source_sha256": "6b9d64ce5aa9bd8f1bc490797a98b36031e470e433fa860621c48acb1d8c2558",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/databricks/1_6_005.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/databricks/1_6_005.yaml",
+   "source_sha256": "c50b67173fc63d038fc43a63679897d3f283900da134cd53c2a9dbc304a1864e",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/redshift/1_3_007.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/redshift/1_3_007.yaml",
+   "source_sha256": "7313cebbd7e1dd6398fabc2514b4df7029372c3e415effd5938140d1c5ac2844",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/redshift/1_4_011.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/redshift/1_4_011.yaml",
+   "source_sha256": "93133b45a090e409666b7b4b6893fe345e3eb3888d70f4811208e280a1b7b466",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/redshift/1_4_013.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/redshift/1_4_013.yaml",
+   "source_sha256": "c0807a63116dc91da4739411537d19f93d6501a78425835a0dc0fb126564c4af",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/redshift/1_4_014.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/redshift/1_4_014.yaml",
+   "source_sha256": "c94b615fe2f105ddca0a2669e3068906e8ee7e814be8a1b4dbdf079abafad59b",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/redshift/1_5_006.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/redshift/1_5_006.yaml",
+   "source_sha256": "5863765cba097f5c4634eec8962c8f62eeaa3a0af809bf1d2177cc103ccf9898",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/redshift/1_5_007.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/redshift/1_5_007.yaml",
+   "source_sha256": "43ca144ad8564a6f748d9781472f7e3797c427eaec781f4e192659253dd0d35e",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/redshift/1_5_008.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/redshift/1_5_008.yaml",
+   "source_sha256": "cb0d683b7d01456647752c137ac7950cad550d5259e4fd4cefb9c80593c20a43",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/redshift/1_6_004.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/redshift/1_6_004.yaml",
+   "source_sha256": "2de50c8232f412eda9955d2d35a4446d0e96ab14f0b9d2d17a2dbaa82c709a9e",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/redshift/1_7_004.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/redshift/1_7_004.yaml",
+   "source_sha256": "7e3f00bb767e847ef7163a43b4c906f9fe8f0f6e3fdf779acda753b091a76d78",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/snowflake/1_3_015.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/snowflake/1_3_015.yaml",
+   "source_sha256": "45cd3c6404344287df2ff8aa08507a1d4331f95a7c20087c9bccb1f79c6cc65e",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/snowflake/1_4_009.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/snowflake/1_4_009.yaml",
+   "source_sha256": "55613ec1b97a1f5a64beb2c93de3664cd3e00dfec35b4b24e474494263d2ac52",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/spark/1_3_010.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/spark/1_3_010.yaml",
+   "source_sha256": "2954c091d3cff0228cd510f4ecadeb5510f9039b97b5d9e5ae15ff01ed864ad4",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/spark/1_3_011.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/spark/1_3_011.yaml",
+   "source_sha256": "fd6089c8683e0449fed9867150d52a069ea6f0abf1906877eef675681c4597db",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/kb/spark/1_6_010.yaml": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/kb/spark/1_6_010.yaml",
+   "source_sha256": "ddcbb02c9a965e0b514bc67b43f1469c64c07853010fecdfe3b99426d039bea6",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/exec-local.md": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/exec-local.md",
+   "source_sha256": "cb3fc3b5fc223f6c1466b8a6928d73e16ed939543e2646499b0feddb10d01774",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/exec-platform.md": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/exec-platform.md",
+   "source_sha256": "e809b8660f416a9ee88325732569d8fed53133987c04a7386c4e099648e65327",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_10_bigquery.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_10_bigquery.json",
+   "source_sha256": "e526b79bf6641deab1ef76c4d58d191e41f71cfba59623365b2d468bf465c23d",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_10_core.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_10_core.json",
+   "source_sha256": "01378f77c00d2a86968d68734078c799f96dcaa3b5bdbb3be659369bb4d662cc",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_10_databricks.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_10_databricks.json",
+   "source_sha256": "d4444ab51891eb3135e43728554102c97ade8512ff8743e126e02ba91ce36678",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_10_redshift.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_10_redshift.json",
+   "source_sha256": "6cb2a1a0d3bdd1ef137dadf6ef2988225aa60e58679a7f193cc198be4a0b3e26",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_10_snowflake.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_10_snowflake.json",
+   "source_sha256": "7d464a701ec8e718372f65cb5f92237eb2601fcc53f34a97257768560a95fab1",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_10_spark.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_10_spark.json",
+   "source_sha256": "d8fdb4211d15d5b359fe231f793b8586a29e1c0b7a2fc934619e597c1651583b",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_11_bigquery.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_11_bigquery.json",
+   "source_sha256": "57a325332bdcb7237496d09f77b38e3a7a491f7a5af0b895b7ec52c2a49d4399",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_11_core.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_11_core.json",
+   "source_sha256": "966d6561cf46e4ff0ede20c95e355690025e499ded201107eee167f3e995de1c",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_11_databricks.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_11_databricks.json",
+   "source_sha256": "b9140097d6a1434280a41d21d188242dbe41b8cd71ab2b87ef65a501fdbbef72",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_11_redshift.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_11_redshift.json",
+   "source_sha256": "dbce2466e1199b6254d2985b7659192761d8949e1de24eeb6880c8f519478792",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_11_snowflake.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_11_snowflake.json",
+   "source_sha256": "609a8c17494f4997c9c93487a7c362be8ba26f7e7101746a5a37413142f15561",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_11_spark.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_11_spark.json",
+   "source_sha256": "580fc180739f6f4b9d61af99c035352e27efefc0841d73b8b9c579b80a73e1c5",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_3_bigquery.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_3_bigquery.json",
+   "source_sha256": "86e53e4403d2ef8b9b798fcecfeafb80cb792f4ee18ab41beec42514ad041c37",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_3_core.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_3_core.json",
+   "source_sha256": "0b228ebac24b468113775bdf7980ef1fd39ff80889b6f820be9e6d12406cccce",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_3_databricks.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_3_databricks.json",
+   "source_sha256": "3cd68962b2690671e93683b267f7c4de1b818b8a6b91ac22e1170b931c8e6433",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_3_redshift.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_3_redshift.json",
+   "source_sha256": "5cb4687efe5576bc8035d1949b1bb21c2330f182de6017d00f748c7185c571ba",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_3_snowflake.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_3_snowflake.json",
+   "source_sha256": "8b64cc97135c8d77c13076aadc060ad608aa94c5d97b09e94ed1fb9b96dff48e",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_3_spark.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_3_spark.json",
+   "source_sha256": "02110c0e4468d71431455c5e8e9d280f793fe2d5913e19abc957dcf2fd73f77e",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_4_bigquery.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_4_bigquery.json",
+   "source_sha256": "f82ed8c3bb57fad8f68700bbdff2c626b57daa6eac9fa8c10797448ce3635469",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_4_core.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_4_core.json",
+   "source_sha256": "9cc65336bb2d1d23bca984beb913e01d585a9f0de952f0d2f8e55fc93353ecd0",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_4_databricks.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_4_databricks.json",
+   "source_sha256": "b947c04caa3f35da7a1bebd34b0cb805b56c4b33791ed46091e1dd55b06ca5cb",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_4_redshift.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_4_redshift.json",
+   "source_sha256": "46814bed8ccefd6d7aeb6e990b3e054e037e97cee521504bee7368f45e726aad",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_4_snowflake.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_4_snowflake.json",
+   "source_sha256": "91fb9de02bcf6edfc7e6d8aa2e4a883e42bb4573dc42b4cb0e061344117256dd",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_4_spark.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_4_spark.json",
+   "source_sha256": "9bb288c65b112a6274fef82d4e5ccd22d9d82ae6fb077b2aadc3aef4740f1fa4",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_5_bigquery.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_5_bigquery.json",
+   "source_sha256": "3d922cbd4493905487a09d34ccd13f016277afc2e362084ef8888b8d08699841",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_5_core.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_5_core.json",
+   "source_sha256": "9beff4937844e0bf042607debef68c69acc39ef6c8100adaac096bb3a9c012a1",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_5_databricks.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_5_databricks.json",
+   "source_sha256": "7fd79f3ceb8e40d363e476ce3207277db49779789f84d80435e6b2ec782174bf",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_5_redshift.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_5_redshift.json",
+   "source_sha256": "2aec7e0c6537d293aaca7438489669a62beabc48813e64689868666f724315d8",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_5_snowflake.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_5_snowflake.json",
+   "source_sha256": "df164de8fda0b23dafdf4fd22cb9ae6873b343eb7c0bd55a36a7a3680e0eed2f",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_5_spark.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_5_spark.json",
+   "source_sha256": "519f044339f7c72c35f90a7494f3f764408ecf16964e228ed388fd1414f13307",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_6_bigquery.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_6_bigquery.json",
+   "source_sha256": "e33a0201e64aaaa69601d220f18da9f599fc4a53193bbdea4d1285217ae5beba",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_6_core.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_6_core.json",
+   "source_sha256": "3e1d65d3af232a84f4ba81caac9543edff2092751a71c7a35cf918d2dcc30b05",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_6_databricks.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_6_databricks.json",
+   "source_sha256": "2a2b7300693771f2eaca5901f3722a81e6c5128af005a9b3b11b8482535e7093",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_6_redshift.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_6_redshift.json",
+   "source_sha256": "d2303402b1375f1421f7438a4dad43abd29a620e2fd1983dbb209c59055f4ed6",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_6_snowflake.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_6_snowflake.json",
+   "source_sha256": "c3372d9cc7c0c2e4d8948e7707f7322b0ae97818c09bf6d67cc5969d251a6752",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_6_spark.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_6_spark.json",
+   "source_sha256": "ce66a98319403944f7294de113ede28c26afcf8123d28400e808b2fe9356de84",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_7_bigquery.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_7_bigquery.json",
+   "source_sha256": "6345700756770191c4ac6ca20de7b19526c1e89f8d8a8fe7fdcb7990394be3db",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_7_core.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_7_core.json",
+   "source_sha256": "c0fd42d5eef5b870e5e2079208c85d6e4dac21d59fcd16376927ed6c564234bd",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_7_databricks.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_7_databricks.json",
+   "source_sha256": "e7e909b2669e88b38591dae0702b56202a1954faef20218d65b256766bd20d9a",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_7_redshift.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_7_redshift.json",
+   "source_sha256": "921028ed68d4348da37e047c7185dab0ab1a31d60ba25b9cd916543b199313d8",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_7_snowflake.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_7_snowflake.json",
+   "source_sha256": "72f49720ed8468088e715f89d8ef71252449b0d5afb88db078ae6a810ba010ba",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_7_spark.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_7_spark.json",
+   "source_sha256": "3a235e384c56910e511fa60c4f1d7cc6d96964a4182b9c64e000f87e49b22ff7",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_8_bigquery.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_8_bigquery.json",
+   "source_sha256": "76fd9893154a21d26a873405ec63fa106f155da4d2349bd9fbf8deab0e125bd5",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_8_core.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_8_core.json",
+   "source_sha256": "b2812c35060e77bf411f765a74668ad3c2642e87602f19efbea4c8807c4a39ce",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_8_databricks.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_8_databricks.json",
+   "source_sha256": "8b9172548e49593cfd9d0f0075c638024f8454ef319cd48acaa867e897a70c08",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_8_redshift.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_8_redshift.json",
+   "source_sha256": "82320f7bdcff6d01c5dc5e0bafce4740b50391ac97233eaf250fc3bbfac36379",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_8_snowflake.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_8_snowflake.json",
+   "source_sha256": "a0c00a4819e6c698e474e77a34688d77ecddc9eff1cb5f4250c8ddabc2338d6b",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_8_spark.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_8_spark.json",
+   "source_sha256": "26ddf76f5672baaebaf5f9cf2240b3b7d30a564601ee6697f85f4025a9b755f0",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_9_bigquery.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_9_bigquery.json",
+   "source_sha256": "cd71a690f951e8a9d9791d6343a43058c70c12c51e4947f0f7b32fafa071df2b",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_9_core.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_9_core.json",
+   "source_sha256": "b2b8fea23e46d5f5c95e0933f60358d39e7c494e76557fed356d4ca0709da844",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_9_databricks.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_9_databricks.json",
+   "source_sha256": "50dae95b8b4b9d240cbe699020c5af5902f5d8fbc525d7355a1bfccc153c46c9",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_9_redshift.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_9_redshift.json",
+   "source_sha256": "d5822669b189a4776a487e60d8d8eb36ad1d4d00e89595416f847be92bfd23d5",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_9_snowflake.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_9_snowflake.json",
+   "source_sha256": "14dde131360ee014eb3f2e02b66df29dd5cc67c30b9b9e752e6a77d68e1065d1",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/references/kb_1_9_spark.json": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/references/kb_1_9_spark.json",
+   "source_sha256": "9d2c1da78f163349fd1792201aae5227b653eb0568c6027c070259ce65805483",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/scripts/tools.py": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/scripts/tools.py",
+   "source_sha256": "6d06f2abb680a1184fd5b5b1b9bba04680f6b43d8dab331829fecc76ce5ae80f",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/scripts/validate.py": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/scripts/validate.py",
+   "source_sha256": "bc2cbc10ad749134bbc73f80d8b56027d0a062cad72c2e1e9c67b2199d9a3e02",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/upgrading-dbt/SKILL.md": {
+   "source": "dbt-agent-skills-main/skills/dbt-migration/skills/upgrading-dbt/SKILL.md",
+   "source_sha256": "830997dc9dfdefe3466d627092100984277e11bab3c2119dc8873a84ea69cbd9",
+   "skill": "upgrading-dbt",
+   "relocated": false
+  },
+  ".agents/skills/auditing-skills/SKILL.md": {
+   "source": "dbt-agent-skills-main/.claude/skills/auditing-skills/SKILL.md",
+   "source_sha256": "bd6a7be985ac35aadc0574df1c4d8b179fca51b7bf4b71f61bcaf714ef5903ee",
+   "skill": "auditing-skills",
+   "relocated": false
+  },
+  ".agents/skills/LICENSE": {
+   "source": "dbt-agent-skills-main/LICENSE",
+   "source_sha256": "a25c0f444db00399e225e96559b376d92188fbab622b50c5d4db7c556f77daff",
+   "skill": null,
+   "relocated": false
+  }
+ }
+}
