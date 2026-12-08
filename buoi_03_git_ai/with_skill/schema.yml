@@ -1,0 +1,120 @@
+version: 2
+
+sources:
+  - name: globalmart_raw
+    description: "Raw ingestion tables loaded from GlobalMart Vietnam raw_data/ files."
+    tables:
+      - name: orders_raw
+        description: "Raw order webhook events (contains retry duplicates, dirty currency strings, and invalid rows)."
+        columns:
+          - name: order_id
+            description: "Business identifier of an order (not unique in raw layer due to webhook retries)."
+            data_tests:
+              - not_null
+      - name: products
+        description: "Product catalog dimension table with unnormalized category casing/whitespace."
+        columns:
+          - name: product_id
+            description: "Primary key of the product catalog."
+            data_tests:
+              - unique
+              - not_null
+
+models:
+  - name: fct_daily_category_revenue
+    description: |
+      Daily net revenue and gross profit summary by normalized product category for executive reporting.
+      Grain: one row per (order_date, category_norm).
+      Only includes deduplicated (Last-Write-Wins) valid PAID orders.
+    config:
+      contract:
+        enforced: false
+    data_tests:
+      - dbt_utils.expression_is_true:
+          arguments:
+            expression: "net_revenue_vnd >= 0 AND net_revenue_vnd <= gross_revenue_vnd"
+          description: |
+            Net revenue must never be negative or exceed gross revenue.
+            Debug steps:
+            1. Inspect failing (order_date, category_norm) rows.
+            2. Verify discount_pct filter [0.0, 1.0] and quantity > 0 guard in stg_orders.
+            3. Check unit_price_vnd currency regex cleaning for malformed strings.
+    columns:
+      - name: daily_category_key
+        description: "Surrogate primary key generated from (order_date, category_norm)."
+        data_tests:
+          - unique
+          - not_null
+
+      - name: order_date
+        description: "Order calendar date (partition key) derived from the latest valid order_timestamp."
+        data_tests:
+          - not_null
+          - dbt_utils.accepted_range:
+              arguments:
+                min_value: "DATE '2026-01-01'"
+                max_value: "DATE '2026-12-31'"
+                inclusive: true
+
+      - name: category_norm
+        description: "Normalized lowercase, whitespace-trimmed product category used for reliable grouping."
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values:
+                  - beauty
+                  - books
+                  - electronics
+                  - fashion
+                  - groceries
+                  - home & living
+                  - sports
+
+      - name: category_name
+        description: "Title-cased display label of the product category for BI dashboards."
+
+      - name: paid_order_count
+        description: "Distinct count of valid PAID orders after Last-Write-Wins deduplication."
+        data_tests:
+          - not_null
+          - dbt_utils.accepted_range:
+              arguments:
+                min_value: 1
+                inclusive: true
+
+      - name: total_units_sold
+        description: "Total units sold across valid PAID orders in the day and category."
+        data_tests:
+          - not_null
+          - dbt_utils.accepted_range:
+              arguments:
+                min_value: 1
+                inclusive: true
+
+      - name: gross_revenue_vnd
+        description: "Gross revenue before discounts in VND: SUM(quantity * unit_price_vnd)."
+        data_tests:
+          - not_null
+
+      - name: total_discount_vnd
+        description: "Total discount amount in VND: SUM(ROUND(quantity * unit_price_vnd * discount_pct, 0))."
+        data_tests:
+          - not_null
+
+      - name: net_revenue_vnd
+        description: "Net revenue in VND: SUM(ROUND(quantity * unit_price_vnd * (1 - discount_pct), 0))."
+        data_tests:
+          - not_null
+
+      - name: avg_order_value_vnd
+        description: "Average net revenue per PAID order (AOV) in VND."
+
+      - name: total_cogs_vnd
+        description: "Total cost of goods sold in VND: SUM(quantity * cost_price_vnd)."
+
+      - name: gross_profit_vnd
+        description: "Gross profit in VND: net_revenue_vnd - total_cogs_vnd."
+
+      - name: gross_margin_pct
+        description: "Gross margin percentage: 100.0 * gross_profit_vnd / net_revenue_vnd."

@@ -10,7 +10,9 @@ __pycache__/
 .env
 data/raw/ 
 *.parquet
-*.tar 
+*.tar
+raw_data/
+dbt-agent-skills-main/ 
 
 # Distribution / packaging
 .Python
