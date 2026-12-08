@@ -1,0 +1,77 @@
+{
+  "execution_time_seconds": 1.089,
+  "orders": {
+    "total_raw_rows": 50000,
+    "duplicate_rows_dropped": 1195,
+    "unique_orders_with_valid_ts": 48735,
+    "valid_orders_total": 43244,
+    "valid_orders_by_status": {
+      "PAID": 26820,
+      "PENDING": 5263,
+      "REFUNDED": 5436,
+      "CANCELLED": 5725
+    },
+    "quarantine_orders_total": 5561,
+    "quarantine_reasons_breakdown": {
+      "BLACKLISTED_CUSTOMER": 4923,
+      "INVALID_QUANTITY": 220,
+      "UNKNOWN_CUSTOMER": 180,
+      "INVALID_DISCOUNT": 150,
+      "INVALID_TIMESTAMP": 70,
+      "FUTURE_TIMESTAMP": 70
+    }
+  },
+  "revenue_vnd": {
+    "total_paid_net_revenue": 71950021450,
+    "by_channel": {
+      "SHOPEE": 14948849750,
+      "APP_ANDROID": 14558572900,
+      "TIKTOK": 14500509600,
+      "WEB": 14163945850,
+      "APP_IOS": 13778143350
+    },
+    "by_category": {
+      "Books": 11890605950,
+      "Electronics": 11866956500,
+      "Fashion": 10924020350,
+      "Groceries": 9919118000,
+      "Beauty": 9857273150,
+      "Sports": 8877056950,
+      "Home & Living": 8614990550
+    },
+    "by_city": {
+      "Da Nang": 10980463650,
+      "Hai Phong": 10449198800,
+      "Can Tho": 10393561750,
+      "Binh Duong": 10318969450,
+      "Dong Nai": 10249691450,
+      "Tp Hcm": 9121809200,
+      "Ha Noi": 8605385000,
+      "Ho Chi Minh": 1233954350,
+      "Hanoi": 596987800
+    }
+  },
+  "payments": {
+    "total_lines": 29978,
+    "corrupt_json_lines": 18,
+    "valid_events": 29960,
+    "success_events": 29960,
+    "non_success_events": 0,
+    "invalid_paid_at": 0
+  },
+  "reconciliation": {
+    "paid_orders_checked": 26820,
+    "matched_ok_orders": 26339,
+    "anomalous_orders_total": 481,
+    "anomaly_flags_breakdown": {
+      "AMOUNT_MISMATCH": 262,
+      "DOUBLE_CHARGE": 118,
+      "MISSING_PAYMENT": 219
+    }
+  },
+  "output_files": {
+    "payment_anomalies_report": "output\\payment_anomalies_report.csv",
+    "quarantine_orders": "output\\quarantine_orders.csv",
+    "summary_report": "output\\summary_report.json"
+  }
+}

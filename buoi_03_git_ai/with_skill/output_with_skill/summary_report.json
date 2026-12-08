@@ -1,0 +1,78 @@
+{
+  "execution_time_seconds": 0.8256,
+  "orders": {
+    "rows_read": 50000,
+    "rows_deduped": 48800,
+    "duplicates_seen": 1200,
+    "lww_overwrites": 600,
+    "lww_stale_ignored": 600,
+    "paid_to_cancelled_transitions": 176,
+    "rows_valid": 43244,
+    "rows_rejected": 5556,
+    "valid_by_status": {
+      "CANCELLED": 5725,
+      "PAID": 26820,
+      "PENDING": 5263,
+      "REFUNDED": 5436
+    },
+    "rejection_reasons": {
+      "BLACKLISTED_CUSTOMER": 4933,
+      "INVALID_QUANTITY": 220,
+      "UNKNOWN_CUSTOMER": 180,
+      "INVALID_DISCOUNT": 150,
+      "FUTURE_TIMESTAMP": 70,
+      "INVALID_TIMESTAMP": 65
+    }
+  },
+  "net_revenue_vnd": {
+    "total_paid_net_revenue": 71950021450,
+    "by_channel": {
+      "SHOPEE": 14948849750,
+      "APP_ANDROID": 14558572900,
+      "TIKTOK": 14500509600,
+      "WEB": 14163945850,
+      "APP_IOS": 13778143350
+    },
+    "by_category": {
+      "Books": 11890605950,
+      "Electronics": 11866956500,
+      "Fashion": 10924020350,
+      "Groceries": 9919118000,
+      "Beauty": 9857273150,
+      "Sports": 8877056950,
+      "Home & Living": 8614990550
+    },
+    "by_city": {
+      "Da Nang": 10980463650,
+      "Hai Phong": 10449198800,
+      "Can Tho": 10393561750,
+      "Ho Chi Minh": 10355763550,
+      "Binh Duong": 10318969450,
+      "Dong Nai": 10249691450,
+      "Ha Noi": 9202372800
+    }
+  },
+  "payments": {
+    "jsonl_read": 29978,
+    "jsonl_parse_errors": 18,
+    "row_validation_errors": 0,
+    "utc_z_converted": 9044,
+    "non_success_events": 0,
+    "duplicate_event_ids": 0,
+    "success_events_unique": 29960
+  },
+  "reconciliation": {
+    "paid_orders_checked": 26820,
+    "matched": 26339,
+    "missing_payment": 219,
+    "double_charge": 118,
+    "amount_mismatch": 144,
+    "anomalies_total": 481,
+    "orphan_payment": 3241
+  },
+  "output_files": {
+    "payment_anomalies_report": "output_with_skill\\payment_anomalies_report.csv",
+    "quarantine_orders": "output_with_skill\\quarantine_orders.csv",
+    "summary_report": "output_with_skill\\summary_report.json"
+  }
+}
