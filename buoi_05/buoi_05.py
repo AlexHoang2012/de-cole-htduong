@@ -287,3 +287,27 @@ print('Thống kê lỗi  :', q)
 # Số đơn hợp lệ : 1
 # Tổng doanh thu: 900,000 VND
 # Thống kê lỗi  : {'blacklist': 1, 'inactive': 1, 'invalid_boundary': 2}
+
+# ==============================================================================
+# Slide 31 — Thao tác chuẩn hóa & tách chuỗi: strip, split, join
+# ==============================================================================
+# • Yêu cầu 1: Gộp nhiều khoảng trắng liên tiếp ở giữa chuỗi và đưa về chữ thường.
+# • Yêu cầu 2: Tách dòng nhật ký (Log) chứa nhiều dấu ':' bằng maxsplit=1 để lấy ngày, cấp độ, tên dịch vụ (svc) và nội dung thông điệp (msg).
+
+print('--- Slide 31 (Chuẩn hóa chuỗi & tách Log) ---')
+
+# 1. Gộp nhiều khoảng trắng liên tiếp ở giữa chuỗi
+raw = '  ha   noi  '
+clean = ' '.join(raw.strip().lower().split())
+print('Chuỗi sạch:', clean)  # -> ha noi
+
+# 2. Tách chuỗi chứa nhiều dấu ':' bằng maxsplit=1
+line = ' 2026-03-15 | ERROR | auth: timeout: 30s '
+parts = [p.strip() for p in line.split('|')]
+date_str = parts[0][:10]
+level    = parts[1].upper()
+svc, msg = parts[2].split(':', 1)
+
+print('Ngày  :', date_str)
+print('Cấp độ:', level)
+print(svc.strip(), '|', msg.strip())  # -> auth | timeout: 30s
