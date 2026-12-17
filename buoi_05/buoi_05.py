@@ -232,3 +232,82 @@ for item in valid_orders:
 
 print('valid_orders =', valid_orders)
 print(f'Tổng doanh thu: {total_rev:,} VND ({len(valid_orders)}/{len(order)} đơn)')
+
+# ==============================================================================
+# Slide 27 — Bài 2 (Dạng dict): Nhiều dòng dữ liệu
+# ==============================================================================
+
+orders_dict = [
+  {'oid':'O1','ts':'08:00','cid':'C1','active':'true', 'status':'PAID',     'price':'1,000,000 VND','qty':2,'disc':0.10},
+  {'oid':'O1','ts':'08:05','cid':'C1','active':'true', 'status':'CANCELLED','price':'1,000,000 VND','qty':2,'disc':0.10},
+  {'oid':'O2','ts':'08:01','cid':'C2','active':'false','status':'PAID',     'price':'500,000',      'qty':1,'disc':0.00},
+  {'oid':'O3','ts':'08:02','cid':'C3','active':'true', 'status':'PAID',     'price':'400000 VND',   'qty':0,'disc':0.05},
+  {'oid':'O4','ts':'08:03','cid':'C4','active':'true', 'status':'PAID',     'price':'500,000',      'qty':1,'disc':15.0},
+  {'oid':'O5','ts':'08:04','cid':'C9','active':'true', 'status':'PAID',     'price':'300,000 VND',  'qty':1,'disc':0.00},
+  {'oid':'O6','ts':'08:06','cid':'C5','active':'true', 'status':'PAID',     'price':' 500,000 VND ','qty':2,'disc':0.10},
+]
+blacklist = ['C9']   # Quy mô kiểm thử mở rộng: N = 50.000 đơn, B = 10.000 phần tử chặn
+
+#Đầu ra yêu cầu: Tính số đơn hợp lệ, tổng doanh thu (900.000 VND từ đơn O6) và số đơn bị loại theo 3 nhóm (blacklist, inactive, invalid_boundary) với thời gian chạy < 0,5s ở quy mô 50.000 × 10.000.
+
+print('\n--- Slide 27 (Bài 2 - Dạng dict) ---')
+# Bước 1: Đổi blacklist sang set O(1) & lọc trùng giữ bản ghi có giờ (ts) mới nhất
+bl_set = set(blacklist)
+latest = {}
+for r in orders_dict:
+    oid = r['oid']
+    if oid not in latest or r['ts'] >= latest[oid]['ts']:
+        latest[oid] = r
+
+# Bước 2 & 3: Duyệt các đơn duy nhất, phân loại lỗi và tính doanh thu đơn hợp lệ
+q = {'blacklist': 0, 'inactive': 0, 'invalid_boundary': 0}
+valid_cnt, total_rev = 0, 0
+
+for r in latest.values():
+    if r['cid'] in bl_set:
+        q['blacklist'] += 1
+        continue
+    if r['status'].strip().upper() != 'PAID':
+        continue
+    if r['active'].strip().lower() != 'true':
+        q['inactive'] += 1
+        continue
+    if r['qty'] <= 0 or not (0 <= r['disc'] <= 1):
+        q['invalid_boundary'] += 1
+        continue
+
+    price = int(r['price'].replace(',', '').replace('VND', '').strip())
+    valid_cnt += 1
+    total_rev += round(r['qty'] * price * (1 - r['disc']))
+
+print(f'Số đơn hợp lệ : {valid_cnt}')
+print(f'Tổng doanh thu: {total_rev:,} VND')
+print('Thống kê lỗi  :', q)
+# Kết quả mong đợi:
+# Số đơn hợp lệ : 1
+# Tổng doanh thu: 900,000 VND
+# Thống kê lỗi  : {'blacklist': 1, 'inactive': 1, 'invalid_boundary': 2}
+
+# ==============================================================================
+# Slide 31 — Thao tác chuẩn hóa & tách chuỗi: strip, split, join
+# ==============================================================================
+# • Yêu cầu 1: Gộp nhiều khoảng trắng liên tiếp ở giữa chuỗi và đưa về chữ thường.
+# • Yêu cầu 2: Tách dòng nhật ký (Log) chứa nhiều dấu ':' bằng maxsplit=1 để lấy ngày, cấp độ, tên dịch vụ (svc) và nội dung thông điệp (msg).
+
+print('--- Slide 31 (Chuẩn hóa chuỗi & tách Log) ---')
+
+# 1. Gộp nhiều khoảng trắng liên tiếp ở giữa chuỗi
+raw = '  ha   noi  '
+clean = ' '.join(raw.strip().lower().split())
+print('Chuỗi sạch:', clean)  # -> ha noi
+
+# 2. Tách chuỗi chứa nhiều dấu ':' bằng maxsplit=1
+line = ' 2026-03-15 | ERROR | auth: timeout: 30s '
+parts = [p.strip() for p in line.split('|')]
+date_str = parts[0][:10]
+level    = parts[1].upper()
+svc, msg = parts[2].split(':', 1)
+
+print('Ngày  :', date_str)
+print('Cấp độ:', level)
+print(svc.strip(), '|', msg.strip())  # -> auth | timeout: 30s
